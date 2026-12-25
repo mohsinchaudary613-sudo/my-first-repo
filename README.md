@@ -1,8 +1,8 @@
-My Name is Muhammad Mohsin and I am a student of DAE(Diploma of Associate Engineer) in Information and Communication technology(ICT) at Construction Technology Training Institute(CTTI).I am also very intrested in Artifical Intelligence(AI). I have a exoerience of n8n AI workflows such as gmail workflows RAG workflows and AI chatbot workflows and Appointment bookings workflows connected with Vapi AI and Retell AI and voice calling agents and twilio.I am also pursuing Certified Agentic AI Architect course from PIAIC (presedential initiative of Artificial intelligence and computing.my study areas including Web development,software development,Networking.My aim is to becmome on of these in future:
-1)AI and Automation Engineer.
-2)Network Engineer.
-3)AI powered Software Engineer.
-4)AI powered Web developer.
+My name is Muhammad Mohsin and I am a student of DAE (Diploma of Associate Engineering) in Information and Communication Technology (ICT) at Construction Technology Training Institute (CTTI). I am also very interested in Artificial Intelligence (AI). I have experience with n8n AI workflows, such as Gmail workflows, RAG workflows, AI chatbot workflows and appointment booking workflows connected with Vapi AI and Retell AI, as well as voice calling agents and Twilio. I am also pursuing the Certified Agentic AI Architect course from PIAIC (Presidential Initiative for Artificial Intelligence and Computing). My study areas include web development, software development and networking. My aim is to become one of these in the future:
 
+1. AI and Automation Engineer
+2. Network Engineer
+3. AI-powered Software Engineer
+4. AI-powered Web Developer
 
-            Regards!
+Regards!
